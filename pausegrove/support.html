@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Pausegrove</title>
+  <meta name="description" content="Help with Pausegrove: blocking, breaks, focus sessions, Apple Watch, purchases and your data, and how to send feedback.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#090b12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f7f5" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/icon.svg" alt="" width="34" height="34">Pausegrove</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <article class="readable">
+      <p class="eyebrow">Support</p>
+      <h1>How can we help?</h1>
+      <p class="lead">Most answers are a tap away in the app: open Settings, then Help &amp; support. If something still isn't right, tell us what happened and we'll take a look.</p>
+
+      <div class="grid-2" style="margin-top: 32px;">
+        <div class="card">
+          <h3>Send feedback from the app</h3>
+          <ol class="steps-list">
+            <li>Open Pausegrove and tap Settings (the gear on Today).</li>
+            <li>Choose <strong>Send feedback</strong>, pick a topic and write what happened.</li>
+            <li>Optionally include a short summary, preview it, then mail, copy or share it.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Email</h3>
+          <!-- Keep in step with ReleaseConfiguration.supportEmail (Checks/run.sh compares them). -->
+          <p><a href="mailto:shaurya.gottumukkala@icloud.com">shaurya.gottumukkala@icloud.com</a></p>
+          <p class="muted small">Please don't include passcodes, payment details or private screenshots.</p>
+        </div>
+      </div>
+
+      <h2 id="blocking">Blocking and breaks</h2>
+      <details>
+        <summary>My apps aren't blocked</summary>
+        <p>Open Pausegrove and check that Screen Time is connected, that you've chosen apps, categories or websites, and that the shield is on (the switch on Today). Settings › Run a focus check walks through each step. Then open one of your chosen apps to see the block screen.</p>
+      </details>
+      <details>
+        <summary>Some of my apps aren't blocked</summary>
+        <p>iOS can shield up to 50 single apps and 50 websites at once; categories don't count toward that. Pausegrove stops you at the limit when you choose apps. If you need more, pick a whole category like Social or Games instead of its apps one by one.</p>
+      </details>
+      <details>
+        <summary>My daily time limit didn't keep apps open</summary>
+        <p>A daily time limit (Settings › Daily time limit) keeps your chosen apps open for that much use, then the shield goes up for the rest of the day. A focus mode's schedule, or an iOS Focus set to keep the shield on, comes first: during its window the apps stay shielded even with free time left, and Today says “Free time waits until…”. Your free time is still there when the window ends.</p>
+      </details>
+      <details>
+        <summary>A break didn't end on time</summary>
+        <p>Open Pausegrove to check the countdown, then use End break early and try a chosen app again. If it happens again, send feedback with whether your iPhone was locked, Pausegrove was in the background, or the app had been closed.</p>
+      </details>
+      <details>
+        <summary>I've used today's breaks but need an app</summary>
+        <p>Once your daily budget is used, one emergency break a day is there for something that can't wait: two quiet minutes and a few words first. You can also change your plan in Settings or turn the shield off at any time.</p>
+      </details>
+      <details>
+        <summary>I can't end a focus session early</summary>
+        <p>Tap End session early on Today. With a strict session, you'll be asked to type a short confirmation first, by design. When the session's time is up it ends on its own.</p>
+      </details>
+      <details>
+        <summary>The Short walk doesn't count my steps</summary>
+        <p>Step counting needs Motion &amp; Fitness access for Pausegrove in iOS Settings › Privacy &amp; Security. Without it, the walk is timed and you confirm it yourself. On iPad the walk is always timed.</p>
+      </details>
+
+      <details>
+        <summary>How do I stop Pausegrove from shielding apps?</summary>
+        <p>Turn off the switch on Today, and turn off automatic schedules in Settings › Focus modes &amp; schedules. A strict focus session stays until it ends, or until you type its confirmation. To take away Screen Time access entirely, open iOS Settings › Screen Time and remove Pausegrove from the apps with Screen Time access; every shield it set is lifted.</p>
+      </details>
+      <details>
+        <summary>Pausegrove says some saved modes or sessions couldn't be read</summary>
+        <p>This can happen after moving between test and App Store builds. Pausegrove sets a copy of what it couldn't read aside before saving anything new, and your shield and plan keep working. Send feedback and we'll help you get it back.</p>
+      </details>
+
+      <h2 id="watch">Apple Watch</h2>
+      <details>
+        <summary>My Watch can't reach my iPhone</summary>
+        <p>Check that the Watch is paired with this iPhone and Pausegrove is installed on both. Open Pausegrove on both, then use Settings › Refresh Watch status on the iPhone. A Watch reset earns a break only once your iPhone confirms it.</p>
+      </details>
+
+      <h2 id="account">Plus, purchases and your data</h2>
+      <details>
+        <summary>Is Pausegrove free?</summary>
+        <p>Yes. Everything you need to set a boundary, pause and take breaks is free. Pausegrove Plus isn't on sale yet, so every feature is free today.</p>
+      </details>
+      <details>
+        <summary>A purchase is missing</summary>
+        <p>Once Plus is available: open Settings › Pausegrove Plus and choose Restore purchases with the Apple Account you subscribed with. Apple handles billing and refunds; check your subscriptions in the App Store before buying again.</p>
+      </details>
+      <details>
+        <summary>How do I export or delete my data?</summary>
+        <p>Settings › Your data exports your break history as a CSV file or clears reasons, reflections and weekly notes. Removing the app removes its data from that device. If iCloud settings sync is on, turning it off lets you remove Pausegrove's settings from iCloud too. See the <a href="privacy.html">privacy policy</a> for details.</p>
+      </details>
+      <details>
+        <summary>Does Pausegrove know which apps I use?</summary>
+        <p>No. Apple's Screen Time gives Pausegrove private tokens, not app names or activity. Nothing about your apps leaves your device.</p>
+      </details>
+
+      <h2 id="include">What to include</h2>
+      <ul>
+        <li>Your Pausegrove version (Settings › Help &amp; support shows it) and your iOS or watchOS version. Pausegrove needs iOS 17.4 or later; the Watch app needs watchOS 10.</li>
+        <li>What you expected, what happened instead, and the steps that lead to it.</li>
+        <li>For billing, whether the App Store shows an active subscription. Never send card or receipt details.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Pausegrove. Small choices, visible growth.</span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

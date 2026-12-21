@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surface Quote Support</title>
+<meta name="description" content="Help with Surface Quote: camera measuring, entering sizes by hand, PDF quotes, signatures, backups and subscriptions.">
+<meta name="theme-color" content="#007a41" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="wordmark" href="./"><img src="favicon.png" alt="" width="30" height="30"><span>Surface Quote</span></a>
+    <nav aria-label="Site">
+      <a href="./">Home</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <header>
+    <h1>Support</h1>
+    <p class="meta">Answers to common questions. Still stuck? <a href="#contact">Contact us</a>.</p>
+    <ul class="toc" aria-label="Topics">
+      <li><a href="#measuring">Measuring</a></li>
+      <li><a href="#manual">Entering sizes by hand</a></li>
+      <li><a href="#pdf">PDF quotes</a></li>
+      <li><a href="#signatures">Signatures</a></li>
+      <li><a href="#backups">Backups</a></li>
+      <li><a href="#subscription">Subscription</a></li>
+    </ul>
+  </header>
+
+  <h2 id="measuring">Measuring with the camera</h2>
+  <details>
+    <summary>How do I measure an area?</summary>
+    <div>
+      <ol>
+        <li>In a quote, tap <strong>Add Service</strong>, pick a service priced per square foot, then <strong>Measure Area with Camera</strong>.</li>
+        <li>Move your iPhone slowly over the surface until the dot sits on it.</li>
+        <li>Aim the dot at the first corner and tap <strong>+</strong>. Walk to each next corner in order around the edge and tap <strong>+</strong> again.</li>
+        <li>Tap <strong>✓</strong> to finish. You don't need to go back to the first corner: the shape closes itself.</li>
+      </ol>
+      <p>For an L-shaped driveway or a patio with a separate path, tap <strong>New section</strong> and measure each part. All sections are added up.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I measure a fence or gutters?</summary>
+    <div>
+      <p>Choose a service priced per foot, then <strong>Measure Length with Camera</strong>. Tap <strong>+</strong> at the start, then at each turn along the run, and <strong>✓</strong> at the end. Use <strong>New section</strong> for a separate run.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How accurate is it?</summary>
+    <div>
+      <p>Camera measuring uses Apple's ARKit. On a flat, well-lit surface it is usually within a few percent, which is plenty for quoting. iPhone Pro models with LiDAR find surfaces faster and hold up better in low light.</p>
+      <p>For the best results:</p>
+      <ul>
+        <li>Measure in daylight or good light. Plain concrete at night gives the camera little to track.</li>
+        <li>Move slowly, and keep the corners you tap on the same flat surface.</li>
+        <li>For long or very large areas, measure in sections.</li>
+        <li>Double-check anything the app warns about, such as sides that cross or corners that aren't on one surface.</li>
+      </ul>
+      <p>Measurements are estimates for quoting, not surveys. You can always adjust the number before saving, and check a big job with a tape measure.</p>
+    </div>
+  </details>
+  <details>
+    <summary>It says "Point the camera back at where you were measuring"</summary>
+    <div>
+      <p>The camera lost track of where it was, for example after a phone call or covering the lens. Point it back at the area you were measuring and move slowly; your corners come back once it recognizes the spot. Or tap <strong>✕</strong> to start over.</p>
+    </div>
+  </details>
+  <details>
+    <summary>The camera button is missing, or measuring won't start</summary>
+    <div>
+      <ul>
+        <li><strong>Camera access is off:</strong> open the Settings app → Apps → Surface Quote and turn on Camera.</li>
+        <li><strong>Restricted by Screen Time:</strong> allow the camera in Settings → Screen Time → Content &amp; Privacy Restrictions.</li>
+        <li><strong>Another app is using the camera:</strong> close it and try again.</li>
+        <li><strong>Per-item services</strong> (like windows) are counted, not measured, so they have no camera button.</li>
+      </ul>
+      <p>You can always enter the size by hand instead.</p>
+    </div>
+  </details>
+
+  <h2 id="manual">Entering sizes by hand</h2>
+  <details>
+    <summary>Can I quote without the camera?</summary>
+    <div>
+      <p>Yes. In any service, type the square feet, linear feet or quantity directly. For areas, type the length and width in feet and tap <strong>Use</strong> to multiply them. Sizes are kept to the tenth, exactly as they print and are charged.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I change my services and prices?</summary>
+    <div>
+      <p>Open the <strong>Prices</strong> tab. Tap a service to rename it, change how it's priced (per square foot, per foot or per item) or set its rate. Tap <strong>+</strong> to add one. The starting prices are rough U.S. averages, so set them to what you charge. Your minimum job price is also on this tab.</p>
+      <p>Changing a price doesn't change quotes you've already made.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How are discounts, minimums and tax worked out?</summary>
+    <div>
+      <p>Subtotal, then the discount, then a small job is raised to your minimum job price, then sales tax is added. Every amount is rounded to the cent and the PDF shows each step. Each quote keeps its own tax rate and minimum, so changing them in Settings or Prices only affects new quotes.</p>
+    </div>
+  </details>
+
+  <h2 id="pdf">PDF quotes</h2>
+  <details>
+    <summary>How do I send a quote?</summary>
+    <div>
+      <p>Open the quote and tap <strong>Send Quote</strong>. Surface Quote makes a PDF and opens the share sheet, so you can text it, email it, AirDrop it or save it to Files. Sending by Messages or Mail marks the quote Sent; for anything else the app asks.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I put my logo and business details on the PDF?</summary>
+    <div>
+      <p>Go to <strong>Settings</strong>. Fill in your business name, phone and email, and tap <strong>Add logo</strong>. The terms in Settings print at the bottom of every quote.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Where do job photos go?</summary>
+    <div>
+      <p>Add before and after photos in the quote's Photos section. They print on the last pages of the PDF, six to a page. Press and hold a photo to remove it.</p>
+    </div>
+  </details>
+
+  <h2 id="signatures">Signatures</h2>
+  <details>
+    <summary>How does the customer sign?</summary>
+    <div>
+      <p>Tap <strong>Get Signature</strong> and hand your iPhone to the customer. They check their name, sign in the box with a finger and tap <strong>Accept Quote</strong>. The quote is marked Won, and the PDF shows their signature, name and the date.</p>
+      <p>Customers who can't draw a signature, or who use VoiceOver, can tap <strong>Type instead</strong> and sign by typing their full name.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Why does my quote say "new signature needed"?</summary>
+    <div>
+      <p>The quote was changed after the customer signed: a service, price, discount, tax or the total. A signature only covers what the customer saw, so the PDF leaves the signature off until they sign the current version. Tap <strong>Get new signature</strong>, or undo the change.</p>
+    </div>
+  </details>
+
+  <h2 id="backups">Backups and moving to a new iPhone</h2>
+  <details>
+    <summary>How do I back up my quotes?</summary>
+    <div>
+      <p>Your data is stored only on your iPhone. In <strong>Settings → Your data</strong>, tap <strong>Back up everything</strong> and save the file to iCloud Drive or Files, or send it to yourself. Turn off <strong>Include photos in backup</strong> for a smaller file. Back up regularly, and always before you change phones.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I restore on a new iPhone?</summary>
+    <div>
+      <p>Install Surface Quote, then on the welcome screen tap <strong>Restore from a backup</strong> and choose your backup file. On an iPhone you already use, it's in <strong>Settings → Restore from backup</strong>. Restoring adds what's missing and never changes or duplicates anything already on the iPhone.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Can I export my quotes for my bookkeeping?</summary>
+    <div>
+      <p>Yes. <strong>Settings → Export quotes (CSV)</strong> makes a spreadsheet with each quote's number, date, customer, status and amounts, ready for Numbers, Excel or Google Sheets.</p>
+    </div>
+  </details>
+
+  <h2 id="subscription">Subscription</h2>
+  <details>
+    <summary>What's free, and what does Pro include?</summary>
+    <div>
+      <p>Your first 3 quotes are free, with every feature. Surface Quote Pro unlocks unlimited quotes for $19.99 a month (with a 1-week free trial for new subscribers) or $149.99 a year. Prices may vary by country and are shown in the app before you buy.</p>
+      <p>Quotes you've already made stay yours whether or not you subscribe: you can still open, edit, sign and send them.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I cancel?</summary>
+    <div>
+      <p>Open the Settings app on your iPhone, tap your name, then <strong>Subscriptions</strong> → <strong>Surface Quote Pro</strong> → <strong>Cancel Subscription</strong>. In Surface Quote you can also go to <strong>Settings → Manage Subscription</strong>. Cancel at least 24 hours before the renewal date to avoid being charged for the next period; Pro stays active until the end of the period you've paid for.</p>
+      <p>If you cancel during the free trial, you won't be charged.</p>
+    </div>
+  </details>
+  <details>
+    <summary>I subscribed but the app still asks me to go Pro</summary>
+    <div>
+      <p>Make sure you're signed in with the same Apple Account you subscribed with, then tap <strong>Restore Purchase</strong> on the Pro screen or in Settings. It also works after reinstalling or on a new iPhone.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I get a refund?</summary>
+    <div>
+      <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </div>
+  </details>
+
+  <section class="contact" id="contact">
+    <h2>Contact us</h2>
+    <p>Email <a href="mailto:shaurya.gottumukkala@icloud.com">shaurya.gottumukkala@icloud.com</a>. Tell us your iPhone model and what you were doing, and we'll get back to you, usually within two business days.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">
+    <span>© 2026 Shaurya Gottumukkala</span>
+    <span><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></span>
+  </div>
+</footer>
+</body>
+</html>
